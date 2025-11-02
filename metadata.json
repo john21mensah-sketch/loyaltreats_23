@@ -1,0 +1,9 @@
+
+{
+  "name": "LoyaltyEats AI",
+  "description": "An AI-powered restaurant discovery and loyalty platform. Customers play games to earn points for free meals, while restaurants register to appear in personalized feeds and gain insights from AI-driven ads and recommendations.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
